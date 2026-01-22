@@ -1,0 +1,9 @@
+{
+  "name": "portfolio/website",
+  "description": "Portfolio développeur web",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "vlucas/phpdotenv": "^5.6"
+  }
+}
