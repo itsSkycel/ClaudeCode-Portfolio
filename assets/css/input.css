@@ -160,6 +160,17 @@
   .breadcrumb-current {
     @apply text-text-primary;
   }
+
+  /* Navigation links */
+  .nav-link {
+    @apply px-4 py-2 text-sm font-medium text-text-secondary
+           hover:text-text-primary transition-colors rounded-lg
+           hover:bg-surface-light;
+  }
+
+  .nav-link-active {
+    @apply text-primary bg-primary/10;
+  }
 }
 
 @layer utilities {

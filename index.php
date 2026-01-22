@@ -7,6 +7,10 @@ include_template('header', [
     'pageTitle' => 'Portfolio en construction',
     'pageDescription' => 'Mon portfolio de développeur web arrive bientôt. Restez connectés !'
 ]);
+
+include_template('navbar', [
+    'currentPage' => 'home'
+]);
 ?>
 
 <main class="min-h-screen flex items-center justify-center">
