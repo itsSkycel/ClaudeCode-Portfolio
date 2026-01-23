@@ -15,15 +15,14 @@ $maxTechs = 4;
     <a href="/projet/<?= htmlspecialchars($slug, ENT_QUOTES, 'UTF-8') ?>" class="block">
         <!-- Thumbnail -->
         <div class="aspect-video overflow-hidden rounded-t-lg bg-surface-alt">
-            <img
-                src="/assets/img/projects/<?= htmlspecialchars($thumbnail, ENT_QUOTES, 'UTF-8') ?>"
-                alt="Aperçu du projet <?= htmlspecialchars($title, ENT_QUOTES, 'UTF-8') ?>"
-                width="400"
-                height="225"
-                loading="lazy"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                onerror="this.src='/assets/img/projects/default-project.webp'; this.onerror=null;"
-            >
+            <?= projectImage(
+                $thumbnail,
+                "Aperçu du projet " . $title,
+                400,
+                225,
+                true,
+                "w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            ) ?>
         </div>
 
         <!-- Contenu -->

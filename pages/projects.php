@@ -8,6 +8,7 @@ $pageDescription = 'Découvrez mes réalisations web : sites vitrines, e-commerc
 $currentPage = 'projets';
 
 $featuredProjects = getProjectsByCategory('vedette');
+$secondaryProjects = getProjectsByCategory('secondaire');
 
 include_template('header', compact('pageTitle', 'pageDescription'));
 include_template('navbar', compact('currentPage'));
@@ -39,7 +40,22 @@ include_template('navbar', compact('currentPage'));
         </div>
     </section>
 
-    <!-- Section projets secondaires (Story 3.5) -->
+    <!-- Section projets secondaires -->
+    <?php if (!empty($secondaryProjects)): ?>
+        <section class="section pt-0">
+            <div class="container-content">
+                <hr class="border-border mb-12">
+
+                <h2 class="text-xl lg:text-heading font-semibold text-text-primary mb-8">Autres projets</h2>
+
+                <div class="space-y-4">
+                    <?php foreach ($secondaryProjects as $project): ?>
+                        <?php include_template('project-card-compact', ['project' => $project]); ?>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+        </section>
+    <?php endif; ?>
 </main>
 
 <?php include_template('footer'); ?>
