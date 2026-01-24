@@ -32,6 +32,17 @@
       "project_slug": null,
       "date": "2024-11-10",
       "featured": false
+    },
+    {
+      "id": 4,
+      "quote": "Célian travaille avec passion. Il a toujours su structurer les tâches qu'on lui confie et s'organise pour mener à bien les missions. Doué d'un bon sens de l'humour, il sait également prendre conscience des impératifs et du sérieux nécessaire au bon fonctionnement des équipes",
+      "author_name": "Pierre Florentin",
+      "author_role": "Gérant",
+      "author_company": "Kiwi-Studio",
+      "author_photo": "pierre-florentin-pp.webp",
+      "project_slug": "acsaintdie",
+      "date": "2024-04-20",
+      "featured": false
     }
   ]
 }
