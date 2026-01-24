@@ -2,9 +2,9 @@
 // Script principal du portfolio
 
 document.addEventListener('DOMContentLoaded', () => {
-    console.log('Portfolio chargé');
     initMobileMenu();
     initNavbarScroll();
+    initEmailProtection();
 });
 
 /**
@@ -84,4 +84,22 @@ function initNavbarScroll() {
             navbar.classList.remove('shadow-lg');
         }
     }, { passive: true });
+}
+
+/**
+ * Protection de l'email contre le scraping
+ * Reconstruit l'adresse email à partir de data-attributes
+ */
+function initEmailProtection() {
+    const emailLink = document.getElementById('email-link');
+    if (!emailLink) return;
+
+    const user = emailLink.dataset.user;
+    const domain = emailLink.dataset.domain;
+
+    if (user && domain) {
+        const email = `${user}@${domain}`;
+        emailLink.href = `mailto:${email}`;
+        emailLink.title = email;
+    }
 }

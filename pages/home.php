@@ -22,7 +22,7 @@ include_template('navbar', compact('currentPage'));
 
             <!-- Nom -->
             <h1 class="text-4xl sm:text-5xl lg:text-display font-bold text-text-primary mb-6 animate-fade-in animation-delay-100">
-                Prénom <span class="text-primary">NOM</span>
+                Célian <span class="text-primary">Burst</span>
             </h1>
 
             <!-- Titre -->

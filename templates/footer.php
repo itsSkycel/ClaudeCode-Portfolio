@@ -14,6 +14,10 @@ $currentYear = date('Y');
     </footer>
 
     <!-- Scripts -->
+    <?php if (defined('RECAPTCHA_SITE_KEY') && RECAPTCHA_SITE_KEY): ?>
+    <script>window.RECAPTCHA_SITE_KEY = '<?= htmlspecialchars(RECAPTCHA_SITE_KEY) ?>';</script>
+    <script src="https://www.google.com/recaptcha/api.js?render=<?= htmlspecialchars(RECAPTCHA_SITE_KEY) ?>" async defer></script>
+    <?php endif; ?>
     <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
