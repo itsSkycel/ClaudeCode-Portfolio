@@ -41,7 +41,18 @@
       "author_company": "Kiwi-Studio",
       "author_photo": "pierre-florentin-pp.webp",
       "project_slug": "acsaintdie",
-      "date": "2024-04-20",
+      "date": "2026-01-21",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "quote": "Cela fait maintenant 3 ans que j'utilise les services d'hébergement d'Araneite. J'utilise l'adresse mail de manière professionnelle et l'hébergement pour me faire un site portfolio. Je n'ai rien à redire sur le service. J'ai accès à tous mes identifiants pour avoir un contrôle autonome. En 3 ans, je n'ai eu qu'un problème de connexion au serveur, et celui-ci a été réglé très rapidement par l'administrateur. Le service est peu cher et suffit amplement pour avoir une présence en ligne. j'en suis très content.",
+      "author_name": "Corentin Adam",
+      "author_role": "Freelance - Motion design / VFX / audiovisuel",
+      "author_company": "",
+      "author_photo": "corentin-adam-pp.webp",
+      "project_slug": "",
+      "date": "2024-04-25",
       "featured": false
     }
   ]
